@@ -1,0 +1,9 @@
+6/12-2018
+Idag fick vi i uppgift att göra en egen julsida. Jag började lektionen med att fundera på vad jag ville att min hemsida skulle bestå av. Jag tyckte att det skulle vara en kul grej att ha en timer som räknar ner hur lång tid det är kvar till julafton. Dock var jag inte riktigt säker på om detta var möjligt att göra då vi inte gått igenom detta på lektionen. Men jag googlade runt lite och tog reda på hur man gjorde. När jag kände mig relativt säker på detta och fått reda på att detta var möjligt att göra så började jag med att skissa. Jag skissade en startsida till mobilversionen av min sida och även hur jag ville ha sidan med min timer. Jag bestämde mig även under skissandets gång att jag ville ha en sida med förslag på julklappar som man kan köpa. Skissandet höll på hela lektionen och jag blev klar med totalt 3 skisser.
+
+20/12-2018
+Idag så började jag lektionen med att koda startsidan till min mobilversion av appen. Jag gjorde gjorde även en meny till mina andra sidor som jag vill att min hemsida skall bestå av, dock hann jag inte att koda klart alla sidor, men jag har i alla fall gjort så man kan komma åt alla sidor från varandra med hjälp av en sidomeny. Jag blev klar med startsidan, dock gillar jag inte designen den har nu så jag skall fundera lite under lovet på hur man skulle kunna förbättra den och få den snyggare. Nästa gång vi har lektion är efter jullovet. Tills dess skall jag försöka ha en klar bild av hur jag vill att hela min hemsida skall se ut, inte bara vilka funktioner den skall ha utan även hur den skall se ut. Så att jag bara kan fokusera på att koda under hela nästa lektion.
+
+God jul! :D
+
+ 
